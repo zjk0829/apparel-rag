@@ -1,0 +1,7 @@
+-r requirements.txt
+pymilvus>=2.5,<2.6
+FlagEmbedding>=1.3,<2
+langchain-openai>=0.3,<1
+transformers>=4.44,<5
+ragas>=0.2,<0.3
+datasets>=3,<4

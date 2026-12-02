@@ -1,0 +1,41 @@
+[
+  {
+    "id": "FAQ001",
+    "brand": "DEMO",
+    "channel": "official",
+    "version": "demo-v1",
+    "question": "退款一般需要多久",
+    "aliases": [
+      "退款通常多久到账"
+    ],
+    "answer": "【演示政策】退货验收通过后发起原路退款，具体到账时间以支付渠道为准；个人退款进度请在订单系统核实。",
+    "dependencies": {
+      "refund-policy": "demo-v1"
+    }
+  },
+  {
+    "id": "FAQ002",
+    "brand": "DEMO",
+    "channel": "official",
+    "version": "demo-v1",
+    "question": "退回包裹如何填写物流单号",
+    "aliases": [
+      "退货物流单号怎么填"
+    ],
+    "answer": "【演示流程】在订单售后页面选择对应申请，按页面提示填写承运商和寄回运单号。请勿将运单号填写为订单号。",
+    "dependencies": {
+      "return-policy": "demo-v1"
+    }
+  },
+  {
+    "id": "FAQ003",
+    "brand": "DEMO",
+    "channel": "official",
+    "version": "demo-v1",
+    "question": "如何查看商品款号",
+    "aliases": [
+      "款号在哪里看"
+    ],
+    "answer": "【演示说明】可在商品详情页或吊牌查看款号，如 A001；尺码与颜色对应同一款号下的不同 SKU。"
+  }
+]

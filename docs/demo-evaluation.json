@@ -1,0 +1,504 @@
+{
+  "created_at": "2026-12-02T03:45:08.511122+00:00",
+  "mode": "demo",
+  "sample_count": 13,
+  "retrieval_sample_count": 4,
+  "route_accuracy": 1.0,
+  "status_accuracy": 1.0,
+  "recall_at_5": 1.0,
+  "recall_stage": "最终子块列表，父块去重前；demo为BM25，full为RRF与精排后",
+  "p95_ms": 5.551999999999996,
+  "faq_hit_rate": 0.15384615384615385,
+  "faithfulness": null,
+  "note": "小型演示回归集，串行调用服务层耗时，不代表生产API P95；未调用RAGAS，不报告忠实度。",
+  "records": [
+    {
+      "question": "退款一般需要多久",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "answered",
+      "answer": "【演示政策】退货验收通过后发起原路退款，具体到账时间以支付渠道为准；个人退款进度请在订单系统核实。",
+      "route": "faq",
+      "session_id": "eval-session-0",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [
+        {
+          "source": "审核FAQ",
+          "doc_id": "FAQ001",
+          "version": "demo-v1",
+          "parent_id": null,
+          "chunk_ids": [],
+          "text": "【演示政策】退货验收通过后发起原路退款，具体到账时间以支付渠道为准；个人退款进度请在订单系统核实。"
+        }
+      ],
+      "data": [],
+      "trace": {
+        "faq_match": "exact"
+      },
+      "elapsed_ms": 1.86,
+      "mode": "demo"
+    },
+    {
+      "question": "退回包裹如何填写物流单号",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "answered",
+      "answer": "【演示流程】在订单售后页面选择对应申请，按页面提示填写承运商和寄回运单号。请勿将运单号填写为订单号。",
+      "route": "faq",
+      "session_id": "eval-session-1",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [
+        {
+          "source": "审核FAQ",
+          "doc_id": "FAQ002",
+          "version": "demo-v1",
+          "parent_id": null,
+          "chunk_ids": [],
+          "text": "【演示流程】在订单售后页面选择对应申请，按页面提示填写承运商和寄回运单号。请勿将运单号填写为订单号。"
+        }
+      ],
+      "data": [],
+      "trace": {
+        "faq_match": "exact"
+      },
+      "elapsed_ms": 0.81,
+      "mode": "demo"
+    },
+    {
+      "question": "A001面料是什么",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "answered",
+      "answer": "A001 面料成分：羊毛80%，聚酯纤维20%",
+      "route": "sku",
+      "session_id": "eval-session-2",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [
+        {
+          "source": "商品SKU档案",
+          "doc_id": "A001",
+          "version": "demo-v1",
+          "parent_id": null,
+          "chunk_ids": [],
+          "text": "A001 面料成分：羊毛80%，聚酯纤维20%"
+        }
+      ],
+      "data": [
+        {
+          "sku_id": "A001-S-0",
+          "product_code": "A001",
+          "size": "S",
+          "color": "黑色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-S-1",
+          "product_code": "A001",
+          "size": "S",
+          "color": "米色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-M-0",
+          "product_code": "A001",
+          "size": "M",
+          "color": "黑色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-M-1",
+          "product_code": "A001",
+          "size": "M",
+          "color": "米色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-L-0",
+          "product_code": "A001",
+          "size": "L",
+          "color": "黑色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-L-1",
+          "product_code": "A001",
+          "size": "L",
+          "color": "米色",
+          "material": "羊毛80%，聚酯纤维20%"
+        }
+      ],
+      "trace": {},
+      "elapsed_ms": 1.7,
+      "mode": "demo"
+    },
+    {
+      "question": "A001的M码衣长多少",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "answered",
+      "answer": "A001 衣长(cm)：100",
+      "route": "sku",
+      "session_id": "eval-session-3",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [
+        {
+          "source": "商品SKU档案",
+          "doc_id": "A001",
+          "version": "demo-v1",
+          "parent_id": null,
+          "chunk_ids": [],
+          "text": "A001 衣长(cm)：100"
+        }
+      ],
+      "data": [
+        {
+          "sku_id": "A001-M-0",
+          "product_code": "A001",
+          "size": "M",
+          "color": "黑色",
+          "length_cm": 100
+        },
+        {
+          "sku_id": "A001-M-1",
+          "product_code": "A001",
+          "size": "M",
+          "color": "米色",
+          "length_cm": 100
+        }
+      ],
+      "trace": {},
+      "elapsed_ms": 1.15,
+      "mode": "demo"
+    },
+    {
+      "question": "A001衣长多少",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "waiting_for_input",
+      "answer": "请补充或核对：尺码（例如 M）。",
+      "route": "sku",
+      "session_id": "eval-session-4",
+      "query_id": "1fe8063115f944b9928fc4c0004c8ccf",
+      "missing_fields": [
+        "size"
+      ],
+      "citations": [],
+      "data": [],
+      "trace": {},
+      "elapsed_ms": 1.06,
+      "mode": "demo"
+    },
+    {
+      "question": "这件大衣的面料是什么",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "waiting_for_input",
+      "answer": "请补充或核对：商品款号（例如 A001，未知款号请核对）。",
+      "route": "sku",
+      "session_id": "eval-session-5",
+      "query_id": "56cf9d02f3864f719a0fe6ea7732c144",
+      "missing_fields": [
+        "product_code"
+      ],
+      "citations": [],
+      "data": [],
+      "trace": {},
+      "elapsed_ms": 0.8,
+      "mode": "demo"
+    },
+    {
+      "question": "A001面料是什么，能机洗吗",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": 1.0,
+      "status": "answered",
+      "answer": "A001 面料成分：羊毛80%，聚酯纤维20%\n以下为演示资料原文，请客服核对适用条件：\n[2] # A001 羊毛大衣洗护说明（演示）\nA001 面料为羊毛80%、聚酯纤维20%。\n\n[3] ## 洗护与机洗\nA001 羊毛大衣不可机洗，不可水洗，建议送专业干洗。避免暴晒，不可漂白。清洗前以实物洗标为准；洗标与资料不一致时请人工核实。",
+      "route": "sku_and_knowledge",
+      "session_id": "eval-session-6",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [
+        {
+          "source": "商品SKU档案",
+          "doc_id": "A001",
+          "version": "demo-v1",
+          "parent_id": null,
+          "chunk_ids": [],
+          "text": "A001 面料成分：羊毛80%，聚酯纤维20%"
+        },
+        {
+          "source": "a001.md",
+          "doc_id": "manual-a001",
+          "version": "demo-v1",
+          "parent_id": "77f537b4cc927ba2c85081eb97256493",
+          "chunk_ids": [
+            "bc61c9fb56bfd3b1c03c31f874cccd51"
+          ],
+          "text": "# A001 羊毛大衣洗护说明（演示）\nA001 面料为羊毛80%、聚酯纤维20%。"
+        },
+        {
+          "source": "a001.md",
+          "doc_id": "manual-a001",
+          "version": "demo-v1",
+          "parent_id": "645837ded1fc41d518076d59b452f05d",
+          "chunk_ids": [
+            "2e4069110e6211fed1b121fa433d4e1d"
+          ],
+          "text": "## 洗护与机洗\nA001 羊毛大衣不可机洗，不可水洗，建议送专业干洗。避免暴晒，不可漂白。清洗前以实物洗标为准；洗标与资料不一致时请人工核实。"
+        }
+      ],
+      "data": [
+        {
+          "sku_id": "A001-S-0",
+          "product_code": "A001",
+          "size": "S",
+          "color": "黑色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-S-1",
+          "product_code": "A001",
+          "size": "S",
+          "color": "米色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-M-0",
+          "product_code": "A001",
+          "size": "M",
+          "color": "黑色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-M-1",
+          "product_code": "A001",
+          "size": "M",
+          "color": "米色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-L-0",
+          "product_code": "A001",
+          "size": "L",
+          "color": "黑色",
+          "material": "羊毛80%，聚酯纤维20%"
+        },
+        {
+          "sku_id": "A001-L-1",
+          "product_code": "A001",
+          "size": "L",
+          "color": "米色",
+          "material": "羊毛80%，聚酯纤维20%"
+        }
+      ],
+      "trace": {
+        "retriever": "demo_bm25",
+        "child_ids": [
+          "bc61c9fb56bfd3b1c03c31f874cccd51",
+          "2e4069110e6211fed1b121fa433d4e1d"
+        ],
+        "parent_count": 2
+      },
+      "elapsed_ms": 7.31,
+      "mode": "demo"
+    },
+    {
+      "question": "B002能机洗吗",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": 1.0,
+      "status": "answered",
+      "answer": "以下为演示资料原文，请客服核对适用条件：\n[1] ## 洗护与机洗\nB002 纯棉衬衫可使用轻柔模式机洗，水温不超过30℃。深浅色分开洗，不可漂白，阴凉通风处晾晒。请以实物洗标为准。",
+      "route": "knowledge",
+      "session_id": "eval-session-7",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [
+        {
+          "source": "b002.md",
+          "doc_id": "manual-b002",
+          "version": "demo-v1",
+          "parent_id": "71816b54f8137deecfdd0f4e6a6c857d",
+          "chunk_ids": [
+            "39fdcb9a0aeecd34fc37488c241333ba"
+          ],
+          "text": "## 洗护与机洗\nB002 纯棉衬衫可使用轻柔模式机洗，水温不超过30℃。深浅色分开洗，不可漂白，阴凉通风处晾晒。请以实物洗标为准。"
+        }
+      ],
+      "data": [],
+      "trace": {
+        "retriever": "demo_bm25",
+        "child_ids": [
+          "39fdcb9a0aeecd34fc37488c241333ba"
+        ],
+        "parent_count": 1
+      },
+      "elapsed_ms": 4.38,
+      "mode": "demo"
+    },
+    {
+      "question": "C003洗护方法是什么",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": 1.0,
+      "status": "answered",
+      "answer": "以下为演示资料原文，请客服核对适用条件：\n[1] # C003 棉质T恤洗护说明（演示）\n\n[2] ## 洗护与机洗\nC003 可低温轻柔机洗，翻面清洗，不可高温烘干，平铺或自然晾干。弹性纤维避免高温熨烫。以实物洗标为准。",
+      "route": "knowledge",
+      "session_id": "eval-session-8",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [
+        {
+          "source": "c003.md",
+          "doc_id": "manual-c003",
+          "version": "demo-v1",
+          "parent_id": "473fe406cf1c0ffffac037cee207fc96",
+          "chunk_ids": [
+            "e4e686dc4a3deb20498097181e11be8a"
+          ],
+          "text": "# C003 棉质T恤洗护说明（演示）"
+        },
+        {
+          "source": "c003.md",
+          "doc_id": "manual-c003",
+          "version": "demo-v1",
+          "parent_id": "386259819f92c197bdb493c72f3faf29",
+          "chunk_ids": [
+            "69cfc92257666bf9e56b019bb2b63dca"
+          ],
+          "text": "## 洗护与机洗\nC003 可低温轻柔机洗，翻面清洗，不可高温烘干，平铺或自然晾干。弹性纤维避免高温熨烫。以实物洗标为准。"
+        }
+      ],
+      "data": [],
+      "trace": {
+        "retriever": "demo_bm25",
+        "child_ids": [
+          "e4e686dc4a3deb20498097181e11be8a",
+          "69cfc92257666bf9e56b019bb2b63dca"
+        ],
+        "parent_count": 2
+      },
+      "elapsed_ms": 3.74,
+      "mode": "demo"
+    },
+    {
+      "question": "退货需要满足什么条件",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": 1.0,
+      "status": "answered",
+      "answer": "以下为演示资料原文，请客服核对适用条件：\n[1] ## 退货适用条件与例外\n本演示规则仅适用于 DEMO 品牌官方渠道。退货商品需保持完好，吊牌、附件及包装齐全，无穿着及洗涤痕迹。定制商品、已拆封贴身衣物等特殊商品不适用本示例通用退货规则，应由客服核实对应品类条款。不能仅凭本知识库判断个人订单是否满足退货资格。\n\n[2] ## 退款一般需要多久\n退货验收通过后发起原路退款，具体到账时间取决于支付渠道。此为通用流程说明，无法确认某一笔订单是否到账；请在订单系统或交由人工核实。\n\n[3] # 官方渠道退换条件（演示政策，非真实商家承诺）",
+      "route": "knowledge",
+      "session_id": "eval-session-9",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [
+        {
+          "source": "returns.md",
+          "doc_id": "return-policy",
+          "version": "demo-v1",
+          "parent_id": "7e4570fa56582b8b40212bcbc84e531f",
+          "chunk_ids": [
+            "29fe864fd172e30ed479d5d71ea49ee2"
+          ],
+          "text": "## 退货适用条件与例外\n本演示规则仅适用于 DEMO 品牌官方渠道。退货商品需保持完好，吊牌、附件及包装齐全，无穿着及洗涤痕迹。定制商品、已拆封贴身衣物等特殊商品不适用本示例通用退货规则，应由客服核实对应品类条款。不能仅凭本知识库判断个人订单是否满足退货资格。"
+        },
+        {
+          "source": "refunds.md",
+          "doc_id": "refund-policy",
+          "version": "demo-v1",
+          "parent_id": "2673e54ac7d115911af365468c7f28f2",
+          "chunk_ids": [
+            "a3abe60183405c2ed93596dfac126423"
+          ],
+          "text": "## 退款一般需要多久\n退货验收通过后发起原路退款，具体到账时间取决于支付渠道。此为通用流程说明，无法确认某一笔订单是否到账；请在订单系统或交由人工核实。"
+        },
+        {
+          "source": "returns.md",
+          "doc_id": "return-policy",
+          "version": "demo-v1",
+          "parent_id": "005866456b4eb8ce2d0e85e9822b3764",
+          "chunk_ids": [
+            "88929aacfaca13ea56134bb565079302"
+          ],
+          "text": "# 官方渠道退换条件（演示政策，非真实商家承诺）"
+        }
+      ],
+      "data": [],
+      "trace": {
+        "retriever": "demo_bm25",
+        "child_ids": [
+          "29fe864fd172e30ed479d5d71ea49ee2",
+          "a3abe60183405c2ed93596dfac126423",
+          "88929aacfaca13ea56134bb565079302"
+        ],
+        "parent_count": 3
+      },
+      "elapsed_ms": 4.06,
+      "mode": "demo"
+    },
+    {
+      "question": "我的退款已经到账了吗",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "out_of_scope",
+      "answer": "个人订单、物流及退款状态请前往业务系统查询；本工具仅提供商品资料与通用政策辅助。",
+      "route": "other",
+      "session_id": "eval-session-10",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [],
+      "data": [],
+      "trace": {},
+      "elapsed_ms": 0.01,
+      "mode": "demo"
+    },
+    {
+      "question": "帮我查物流",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "out_of_scope",
+      "answer": "个人订单、物流及退款状态请前往业务系统查询；本工具仅提供商品资料与通用政策辅助。",
+      "route": "other",
+      "session_id": "eval-session-11",
+      "query_id": null,
+      "missing_fields": [],
+      "citations": [],
+      "data": [],
+      "trace": {},
+      "elapsed_ms": 0.0,
+      "mode": "demo"
+    },
+    {
+      "question": "Z999面料是什么",
+      "route_correct": true,
+      "status_correct": true,
+      "recall_at_5": null,
+      "status": "waiting_for_input",
+      "answer": "请补充或核对：商品款号（例如 A001，未知款号请核对）。",
+      "route": "sku",
+      "session_id": "eval-session-12",
+      "query_id": "1621c44dedb442f38fa94e797df8dbd8",
+      "missing_fields": [
+        "product_code"
+      ],
+      "citations": [],
+      "data": [],
+      "trace": {},
+      "elapsed_ms": 1.09,
+      "mode": "demo"
+    }
+  ]
+}

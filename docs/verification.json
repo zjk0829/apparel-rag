@@ -1,0 +1,22 @@
+{
+  "verified_on": "2026-12-02",
+  "mode": "demo",
+  "python": "3.12",
+  "tests": {
+    "passed": 26,
+    "command": ".venv/Scripts/python.exe -m pytest -q --disable-warnings"
+  },
+  "checks": [
+    "独立虚拟环境pip check通过",
+    "所有应用及脚本compileall通过",
+    "Docker Compose demo/full配置解析通过（未启动容器）",
+    "桌面和390px移动端浏览器交互通过，无JS错误"
+  ],
+  "not_executed": [
+    "MySQL/Redis/Milvus完整服务联调",
+    "BGE/Qwen/vLLM真实模型推理",
+    "RAGAS评估",
+    "生产并发及历史规模测试"
+  ],
+  "local_url": "http://127.0.0.1:18080"
+}

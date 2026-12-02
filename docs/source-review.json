@@ -1,0 +1,6 @@
+{
+  "scope": "应用源码、文件相对路径、配置、测试、样例数据及项目说明；不含第三方依赖、虚拟环境、缓存与运行日志",
+  "reviewed_files": 54,
+  "legacy_domain_findings": 0,
+  "data_disclosure": "保留虚构样例数据说明与未验证能力边界"
+}

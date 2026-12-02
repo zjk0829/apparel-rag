@@ -1,0 +1,52 @@
+[
+  {
+    "file": "a001.md",
+    "doc_id": "manual-a001",
+    "version": "demo-v1",
+    "brand": "DEMO",
+    "channel": "official",
+    "product_code": "A001",
+    "effective_from": "2024-01-01",
+    "effective_to": "2099-01-01"
+  },
+  {
+    "file": "b002.md",
+    "doc_id": "manual-b002",
+    "version": "demo-v1",
+    "brand": "DEMO",
+    "channel": "official",
+    "product_code": "B002",
+    "effective_from": "2024-01-01",
+    "effective_to": "2099-01-01"
+  },
+  {
+    "file": "c003.md",
+    "doc_id": "manual-c003",
+    "version": "demo-v1",
+    "brand": "DEMO",
+    "channel": "official",
+    "product_code": "C003",
+    "effective_from": "2024-01-01",
+    "effective_to": "2099-01-01"
+  },
+  {
+    "file": "returns.md",
+    "doc_id": "return-policy",
+    "version": "demo-v1",
+    "brand": "DEMO",
+    "channel": "official",
+    "product_code": "",
+    "effective_from": "2024-01-01",
+    "effective_to": "2099-01-01"
+  },
+  {
+    "file": "refunds.md",
+    "doc_id": "refund-policy",
+    "version": "demo-v1",
+    "brand": "DEMO",
+    "channel": "official",
+    "product_code": "",
+    "effective_from": "2024-01-01",
+    "effective_to": "2099-01-01"
+  }
+]

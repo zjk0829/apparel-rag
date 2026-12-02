@@ -1,0 +1,79 @@
+[
+  {
+    "question": "退款一般需要多久",
+    "expected_route": "faq",
+    "expected_status": "answered"
+  },
+  {
+    "question": "退回包裹如何填写物流单号",
+    "expected_route": "faq",
+    "expected_status": "answered"
+  },
+  {
+    "question": "A001面料是什么",
+    "expected_route": "sku",
+    "expected_status": "answered"
+  },
+  {
+    "question": "A001的M码衣长多少",
+    "expected_route": "sku",
+    "expected_status": "answered"
+  },
+  {
+    "question": "A001衣长多少",
+    "expected_route": "sku",
+    "expected_status": "waiting_for_input"
+  },
+  {
+    "question": "这件大衣的面料是什么",
+    "expected_route": "sku",
+    "expected_status": "waiting_for_input"
+  },
+  {
+    "question": "A001面料是什么，能机洗吗",
+    "expected_route": "sku_and_knowledge",
+    "expected_status": "answered",
+    "relevant_child_ids": [
+      "2e4069110e6211fed1b121fa433d4e1d"
+    ]
+  },
+  {
+    "question": "B002能机洗吗",
+    "expected_route": "knowledge",
+    "expected_status": "answered",
+    "relevant_child_ids": [
+      "39fdcb9a0aeecd34fc37488c241333ba"
+    ]
+  },
+  {
+    "question": "C003洗护方法是什么",
+    "expected_route": "knowledge",
+    "expected_status": "answered",
+    "relevant_child_ids": [
+      "69cfc92257666bf9e56b019bb2b63dca"
+    ]
+  },
+  {
+    "question": "退货需要满足什么条件",
+    "expected_route": "knowledge",
+    "expected_status": "answered",
+    "relevant_child_ids": [
+      "29fe864fd172e30ed479d5d71ea49ee2"
+    ]
+  },
+  {
+    "question": "我的退款已经到账了吗",
+    "expected_route": "other",
+    "expected_status": "out_of_scope"
+  },
+  {
+    "question": "帮我查物流",
+    "expected_route": "other",
+    "expected_status": "out_of_scope"
+  },
+  {
+    "question": "Z999面料是什么",
+    "expected_route": "sku",
+    "expected_status": "waiting_for_input"
+  }
+]
